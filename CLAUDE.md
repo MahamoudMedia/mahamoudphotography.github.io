@@ -1,6 +1,6 @@
 # Mahamoud Photography website
 
-Live site: https://www.mahamoudphotography.com (custom domain set in `CNAME`)
+Live site: https://mahamoudphotography.com (custom domain set in `CNAME`)
 Hosting: GitHub Pages from the `main` branch of `MahamoudMedia/mahamoudphotography.github.io`. Pushing to `main` publishes within a minute or two.
 
 ## Business
