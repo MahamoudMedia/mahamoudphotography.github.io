@@ -35,7 +35,7 @@ Baby showers, birthdays/parties, corporate events, multi-day celebrations: no pu
 - Taxes extra: Ontario HST 13%; Quebec GST 5% + QST 9.975%. Show tax as a separate line.
 - Cancellation: client loses half of the 50% retainer (other half refunded). One free date change if Mahamoud is available. Formal terms: `.claude/skills/client-contract/standard-terms.md`.
 - Privacy: no website policy; privacy terms live in the client contract.
-- Gallery stays online 6 months. Portfolio use allowed unless the client opts out. Client provides a meal on 6+ hour days.
+- Payments: e-Transfer or credit card. Gallery stays online 6 months, then files are deleted (no re-delivery). Balance refunded in full on cancellation. Portfolio use allowed unless the client opts out. Client provides a meal on 6+ hour days.
 - Booking: 6–12 months ahead for weddings; a few weeks for portraits/events.
 - Rain: covers for gear, umbrella for the couple, make it part of the day.
 

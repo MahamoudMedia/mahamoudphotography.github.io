@@ -1,6 +1,6 @@
 # Photography Services Agreement — standard terms
 
-Approved by owner 2026-11-28 (cancellation, date change, gallery period, portfolio use, meals). Items marked [OWNER TO CONFIRM] still need a decision. Have an Ontario lawyer review once before first use.
+Approved by owner 2026-11-28. All terms decided; no open items. Have an Ontario lawyer review once before first use.
 
 ---
 
@@ -40,12 +40,12 @@ Add-ons: {{ADD_ONS_OR_NONE}}
 - **Retainer:** 50% of the Total ({{RETAINER}}) is due on signing and secures the date. The date is not reserved until the retainer is received.
 - **Balance:** the remaining {{BALANCE}} is due **two (2) weeks before the event** ({{BALANCE_DUE_DATE}}).
 - **Overtime:** coverage beyond the contracted hours, if requested on the day and the Photographer is able to stay, is billed at **$250 per hour** (plus tax), invoiced after the event.
-- Payment methods: {{PAYMENT_METHODS}} [OWNER TO CONFIRM: e.g. e-Transfer, credit card]
+- Payment methods: Interac e-Transfer or credit card.
 
 ## 4. Cancellation by the Client
 - The Client may cancel by written notice (email is fine).
 - If the Client cancels, **half of the retainer is non-refundable**; the Photographer refunds the other half of the retainer within 14 days.
-- Any balance already paid will be refunded, less the non-refundable portion above. [OWNER TO CONFIRM: keep more if cancelled within 2 weeks of the event, after the balance is paid?]
+- Any balance already paid is refunded in full, no matter how close to the event the cancellation is. Only half of the retainer is kept.
 
 ## 5. Date change
 - The Client may change the event date **once, at no charge**, if the Photographer is available on the new date. All payments carry over to the new date.
@@ -69,7 +69,7 @@ If illness, injury, emergency or other circumstances beyond the Photographer's c
 
 ## 9. Gallery and file storage
 - The online gallery stays available for **six (6) months** from delivery. Please download and back up your images during that time.
-- After six months the Photographer is not required to keep copies. [OWNER TO CONFIRM: offer re-delivery for a fee, or archive for X years?]
+- After six months the gallery and all image files are permanently deleted and cannot be recovered or re-delivered.
 
 ## 10. Privacy
 - The Photographer collects only the personal information needed to provide the service: names, contact details, event details and payment records.
