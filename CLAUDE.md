@@ -22,3 +22,13 @@ Hosting: GitHub Pages from the `main` branch of `MahamoudMedia/mahamoudphotograp
 - No privacy policy on the site (it will live in the client contract). Reviews stay first-name only. Events, baby showers, birthdays and corporate go to the inquiry form, no listed price.
 - Never invent prices, turnaround times, reviews or policies; ask the owner.
 - Keep the copy voice: warm, first person, short sentences, unforced.
+
+## Skills (in `.claude/skills/`)
+Business facts shared by all skills: `.claude/business.md` (keep it in sync with the site).
+- `inquiry-reply`: answer a new lead with a package recommendation and quote
+- `client-contract`: standard contract terms + per-client contracts
+- `client-emails`: booking → prep → delivery → review → referral emails
+- `venue-blog-post`: SEO blog posts / venue guides published on the site
+- `social-captions`: Instagram captions, hashtags, alt text, monthly plan
+- `site-update`: change the site and publish it live
+- `business-advisor`: pricing, marketing and growth consulting
