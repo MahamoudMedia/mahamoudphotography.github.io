@@ -1,0 +1,23 @@
+# Mahamoud Photography website
+
+Live site: https://www.mahamoudphotography.com (custom domain set in `CNAME`)
+Hosting: GitHub Pages from the `main` branch of `MahamoudMedia/mahamoudphotography.github.io`. Pushing to `main` publishes within a minute or two.
+
+## Business
+- Documentary / editorial photographer based in Ottawa; travels to Toronto and Montreal, destination weddings across Canada.
+- Services: weddings, engagement & couples, portraits, events, baby showers, birthdays, corporate.
+- Contact email: info@mahamoudphotography.ca · Instagram: @mahamoud.photography
+- Prices are CAD. Couples from $549; weddings Essential $2,400 / Signature $2,999 (most popular) / Premium $4,499. 50% retainer, balance due 2 weeks before.
+
+## How the site is built
+- One static page: `index.html` holds all HTML, CSS (in `<style>`) and JS (in `<script>`). No build step, no framework.
+- Images live in `images/` (hero-*, port-*, chapter-*, ig-*). Keep `width`/`height` and descriptive `alt` on every `<img>`.
+- Booking form posts to Formspree (`https://formspree.io/f/xojyjbyb`) via `fetch` in the FORM section of the script.
+- A Content-Security-Policy `<meta>` at the top restricts scripts/styles/fonts/connects; add any new external domain there or it will be blocked.
+- SEO: `<title>`, meta description, Open Graph tags and schema.org JSON-LD (business, prices, reviews) are in `<head>`. When prices or reviews change, update both the visible section and the JSON-LD.
+- Update `<lastmod>` in `sitemap.xml` when content changes.
+
+## Working rules
+- Make changes on a branch and show the owner the diff before pushing to `main`, unless told to push directly.
+- Never invent prices, turnaround times, reviews or policies; ask the owner.
+- Keep the copy voice: warm, first person, short sentences, unforced.
