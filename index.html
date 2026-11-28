@@ -435,6 +435,11 @@ section.stage{scroll-margin-top:0}
 .tile-light::after{background:linear-gradient(to bottom,#f7e6c9 0%,#f7e6c9 26%,rgba(247,230,201,0) 48%)}
 .tile-light .tile-copy p{color:#6e6e73}
 .tile-light .tile-link{color:#0066cc}
+.tile-price img{object-position:center top}
+.tile-price::after{background:linear-gradient(to bottom,rgba(0,0,0,.8) 0%,rgba(0,0,0,.55) 22%,rgba(0,0,0,0) 44%)}
+.tile-price .tile-copy{text-shadow:0 2px 14px rgba(0,0,0,.55)}
+.tile-price .tile-copy p{color:rgba(255,255,255,.88)}
+.tile-price .tile-link{color:#5eb0ff}
 
 @media(max-width:960px){
   .nav-links,.nav-cta{display:none}
@@ -639,7 +644,7 @@ section.stage{scroll-margin-top:0}
       <span class="tile-link">See events</span>
     </div>
   </a>
-  <a class="tile tile-light" href="#booking">
+  <a class="tile tile-price" href="#booking">
     <img src="images/chapter-sessions.jpg" alt="Photography sessions in Ottawa, Toronto and Montreal" width="1600" height="2400">
     <div class="tile-copy">
       <h2>From $549.</h2>
