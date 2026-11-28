@@ -367,6 +367,7 @@ nav.solid{background:rgba(0,0,0,.92)}
 footer{background:var(--bg);padding:64px max(22px,5vw) 28px;border-top:1px solid var(--line-strong);color:var(--secondary)}
 .foot-grid{max-width:1120px;margin:0 auto 40px;display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:32px}
 footer svg{display:none}
+footer .social-btn svg{display:block}
 .foot-wordmark{display:block;font-family:var(--display);font-size:21px;font-weight:600;letter-spacing:-.03em;color:var(--ink)}
 .foot-brand-text{font-size:14px;line-height:1.45;color:var(--secondary);max-width:280px;margin-top:8px}
 .foot-col-title{font-size:12px;font-weight:600;letter-spacing:-.01em;text-transform:none;color:var(--ink);margin-bottom:12px;display:block}
@@ -484,10 +485,17 @@ section.stage{scroll-margin-top:0}
   .hero-btns .btn-gold,.hero-btns .btn-outline{text-align:center}
   .hero-stats{gap:18px}
   .h-stat-n{font-size:22px}
-  .port-grid,.ig-grid{grid-template-columns:1fr}
+  .port-grid{gap:8px}
+  .p-overlay{padding:12px}
+  .p-label{font-size:15px}
+  .p-cat{font-size:11px}
+  .hero-btns .btn-outline{color:#fff;border-color:rgba(255,255,255,.85);background:rgba(0,0,0,.28)}
+  .foot-grid{grid-template-columns:1fr 1fr;gap:28px 20px}
+  .foot-grid>div:first-child,.foot-grid>div:last-child{grid-column:1/-1}
+  .foot-bottom{padding-bottom:64px}
   .ig-grid{grid-template-columns:1fr 1fr}
   .form-row2{grid-template-columns:1fr}
-  .foot-grid,.foot-bottom{grid-template-columns:1fr}
+  .foot-bottom{grid-template-columns:1fr}
   .foot-bottom{flex-direction:column}
   .cities-row{flex-direction:column;gap:20px}
   .lb-prev{left:10px}
@@ -1374,6 +1382,12 @@ function submitForm(e) {
   });
 }
 document.getElementById('bookingForm').addEventListener('submit', submitForm);
+</script>
+<script>
+// Phones: tuck the booking banner away once the visitor scrolls past the hero, to free up screen space.
+(function(){var b=document.getElementById("banner");if(!b||!window.matchMedia("(max-width:720px)").matches)return;
+function f(){if(window.scrollY>window.innerHeight*0.6&&!b.hidden){b.hidden=true;if(typeof setScrollPadding==="function")setScrollPadding();window.removeEventListener("scroll",f);}}
+window.addEventListener("scroll",f,{passive:true});})();
 </script>
 </body>
 </html>
