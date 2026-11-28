@@ -82,7 +82,7 @@ If illness, injury, emergency or other circumstances beyond the Photographer's c
 In the unlikely event that images are lost, damaged or not delivered due to equipment failure, data corruption or other causes, the Photographer's total liability is limited to a refund of amounts paid under this Agreement.
 
 ## 12. Force majeure
-Neither party is responsible for failure to perform caused by events beyond their reasonable control (for example severe weather, public-health orders, natural disasters). In that case the parties will first try to reschedule under section 5; if that's not possible, the Photographer refunds all payments except the non-refundable half of the retainer. [OWNER TO CONFIRM: or refund everything in this case?]
+Neither party is responsible for failure to perform caused by events beyond their reasonable control (for example severe weather, public-health orders, natural disasters). In that case the parties will first try to reschedule under section 5; if that's not possible, the Photographer refunds **all payments received**.
 
 ## 13. General
 - This Agreement is governed by the laws of the Province of Ontario and the laws of Canada that apply there.
