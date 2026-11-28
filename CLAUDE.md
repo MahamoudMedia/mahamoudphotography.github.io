@@ -7,7 +7,7 @@ Hosting: GitHub Pages from the `main` branch of `MahamoudMedia/mahamoudphotograp
 - Documentary / editorial photographer based in Ottawa; travels to Toronto and Montreal, destination weddings across Canada.
 - Services: weddings, engagement & couples, portraits, events, baby showers, birthdays, corporate.
 - Contact email: info@mahamoudphotography.ca · Instagram: @mahamoud.photography
-- Prices are CAD. Couples from $549; weddings Essential $2,400 / Signature $2,999 (most popular) / Premium $4,499. 50% retainer, balance due 2 weeks before.
+- Prices are CAD plus applicable taxes (shown as "CAD + tax"). Full gallery delivered within 1 week. Couples from $549; weddings Essential $2,400 / Signature $2,999 (most popular) / Premium $4,499. 50% retainer, balance due 2 weeks before.
 
 ## How the site is built
 - One static page: `index.html` holds all HTML, CSS (in `<style>`) and JS (in `<script>`). No build step, no framework.
@@ -19,5 +19,6 @@ Hosting: GitHub Pages from the `main` branch of `MahamoudMedia/mahamoudphotograp
 
 ## Working rules
 - Make changes on a branch and show the owner the diff before pushing to `main`, unless told to push directly.
+- No privacy policy on the site (it will live in the client contract). Reviews stay first-name only. Events, baby showers, birthdays and corporate go to the inquiry form, no listed price.
 - Never invent prices, turnaround times, reviews or policies; ask the owner.
 - Keep the copy voice: warm, first person, short sentences, unforced.
