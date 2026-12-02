@@ -1477,7 +1477,7 @@ function showMailFallback(data) {
 }
 
 // Optional second copy of every inquiry in the owner's Google Sheet (Apps Script web app). Empty = off.
-const SHEET_BACKUP_URL = '';
+const SHEET_BACKUP_URL = 'https://script.google.com/macros/s/AKfycbwxBEI24mgCNRw7-oK6GR8iedk0ZeZdC8H7Ncl4EmKoCWoWVsE1QakTdPwQpjXBBurA/exec';
 function backupToSheet(data) {
   if (!SHEET_BACKUP_URL) return;
   try { fetch(SHEET_BACKUP_URL, { method: 'POST', mode: 'no-cors', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify(data) }).catch(() => {}); } catch(e) {}
