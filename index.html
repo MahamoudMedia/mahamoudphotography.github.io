@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://*.google-analytics.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https://*.google-analytics.com https://www.googletagmanager.com; connect-src 'self' https://formspree.io https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com; frame-ancestors 'none'; base-uri 'self'; form-action 'self' https://formspree.io; object-src 'none'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://*.google-analytics.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https://*.google-analytics.com https://www.googletagmanager.com; connect-src 'self' https://formspree.io https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com https://script.google.com https://script.googleusercontent.com; frame-ancestors 'none'; base-uri 'self'; form-action 'self' https://formspree.io; object-src 'none'; upgrade-insecure-requests">
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-TSRC8TVRQ9"></script>
 <script>
@@ -202,6 +202,10 @@ picture{display:contents}
 .g-links a{color:#2997ff;text-decoration:none}
 .g-links a:hover{text-decoration:underline}
 .g-links span{color:var(--muted)}
+.form-fallback{margin-top:16px;padding:18px;border-radius:14px;background:#fff4e5;border:1px solid #f9ab00;font-size:15px;line-height:1.5;color:var(--ink)}
+.form-fallback .btn-gold{display:inline-block;margin:12px 0 6px}
+.form-fallback-alt{font-size:13px;color:var(--secondary)}
+.form-fallback-alt a{color:#0071e3}
 .port-more{display:flex;justify-content:center;margin-top:28px}
 .p-cat{display:block;font-size:12px;font-weight:600;letter-spacing:-.01em;text-transform:none;color:rgba(255,255,255,.8);margin-bottom:2px}
 .p-label{font-family:var(--display);font-size:21px;font-weight:600;letter-spacing:-.02em;color:#fff}
@@ -1037,6 +1041,11 @@ section.stage{scroll-margin-top:0}
       </div>
       <div class="fg"><label for="message">Tell Me About Your Vision</label><textarea id="message" placeholder="Share details about your event, ideas, or any questions..."></textarea></div>
       <button type="submit" class="submit-btn" id="submitBtn">Send My Inquiry</button>
+      <div class="form-fallback" id="formFallback" hidden role="alert">
+        <p><strong>Your message couldn't be sent from here.</strong> Nothing you typed is lost: tap below and it opens in your email app, ready to send.</p>
+        <a class="btn-gold" id="fallbackMail" href="mailto:info@mahamoudphotography.ca">Email my inquiry instead</a>
+        <p class="form-fallback-alt">Or write to <a href="mailto:info@mahamoudphotography.ca">info@mahamoudphotography.ca</a></p>
+      </div>
       </form>
       <div class="form-promise">You'll hear back from me, not an assistant.</div>
       </div><!-- /.form-fields -->
@@ -1421,10 +1430,15 @@ function submitForm(e) {
     message: document.getElementById('message').value.trim()
   };
 
+  document.getElementById('formFallback').hidden = true;
+  backupToSheet(data);
+  const ctrl = ('AbortController' in window) ? new AbortController() : null;
+  const timer = ctrl ? setTimeout(() => ctrl.abort(), 15000) : null;
   fetch('https://formspree.io/f/xojyjbyb', {
     method: 'POST',
     headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
-    body: JSON.stringify(data)
+    body: JSON.stringify(data),
+    signal: ctrl ? ctrl.signal : undefined
   })
   .then(res => {
     if (res.ok) {
@@ -1436,16 +1450,36 @@ function submitForm(e) {
         document.getElementById('formSuccess').classList.add('show');
       }, 300);
     } else {
-      btn.disabled = false;
-      btn.textContent = 'Send My Inquiry';
-      alert('Something went wrong. Please try again or email me directly at info@mahamoudphotography.ca');
+      showMailFallback(data);
     }
   })
-  .catch(() => {
-    btn.disabled = false;
-    btn.textContent = 'Send My Inquiry';
-    alert('Something went wrong. Please try again or email me directly at info@mahamoudphotography.ca');
-  });
+  .catch(() => showMailFallback(data))
+  .finally(() => { if (timer) clearTimeout(timer); });
+}
+
+// If the form service can't be reached, hand the visitor a ready-to-send email with everything they typed.
+function showMailFallback(data) {
+  const btn = document.getElementById('submitBtn');
+  btn.disabled = false;
+  btn.textContent = 'Send My Inquiry';
+  const lines = [
+    'Name: ' + data.name, 'Email: ' + data.email, 'Phone: ' + (data.phone || '-'),
+    'Session: ' + (data.service || '-'), 'Date: ' + (data.date || '-'), 'City: ' + (data.city || '-'),
+    'Heard about me: ' + (data.source || '-'), '', data.message || ''
+  ];
+  const href = 'mailto:info@mahamoudphotography.ca?subject=' + encodeURIComponent(data._subject) + '&body=' + encodeURIComponent(lines.join('\n'));
+  document.getElementById('fallbackMail').href = href;
+  const box = document.getElementById('formFallback');
+  box.hidden = false;
+  box.scrollIntoView({behavior:'smooth', block:'center'});
+  try { if (typeof gtag === 'function') gtag('event', 'form_send_failed'); } catch(e) {}
+}
+
+// Optional second copy of every inquiry in the owner's Google Sheet (Apps Script web app). Empty = off.
+const SHEET_BACKUP_URL = '';
+function backupToSheet(data) {
+  if (!SHEET_BACKUP_URL) return;
+  try { fetch(SHEET_BACKUP_URL, { method: 'POST', mode: 'no-cors', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify(data) }).catch(() => {}); } catch(e) {}
 }
 document.getElementById('bookingForm').addEventListener('submit', submitForm);
 </script>
