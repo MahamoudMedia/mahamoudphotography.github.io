@@ -8,7 +8,7 @@ Approved by owner 2026-11-28. All terms decided; no open items. Have an Ontario 
 
 This Agreement is made on {{AGREEMENT_DATE}} between:
 
-**Photographer:** Mahamoud Ahmed, operating as Mahamoud Photography, Ottawa, Ontario · info@mahamoudphotography.ca ("Photographer")
+**Photographer:** Mahamoud Ahmed, operating as Mahamoud Photography, Ottawa, Ontario · info@mahamoudphotography.com ("Photographer")
 
 **Client:** {{CLIENT_NAMES}} · {{CLIENT_EMAIL}} · {{CLIENT_PHONE}} ("Client")
 
@@ -75,7 +75,7 @@ If illness, injury, emergency or other circumstances beyond the Photographer's c
 - The Photographer collects only the personal information needed to provide the service: names, contact details, event details and payment records.
 - Inquiry form submissions are processed by Formspree and sent to the Photographer's email. Galleries are shared by private link.
 - Personal information is never sold or shared with third parties, except service providers needed to run the business (email, gallery hosting, payment processing) or where the law requires it.
-- The Client may ask to see, correct or delete their personal information at any time by emailing info@mahamoudphotography.ca. Payment records may be kept as required for tax purposes.
+- The Client may ask to see, correct or delete their personal information at any time by emailing info@mahamoudphotography.com. Payment records may be kept as required for tax purposes.
 - This section follows Canada's Personal Information Protection and Electronic Documents Act (PIPEDA).
 
 ## 11. Limitation of liability

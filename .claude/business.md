@@ -4,7 +4,7 @@ Single source of truth for every skill. If a fact here disagrees with `index.htm
 
 ## Who
 - Mahamoud Ahmed, documentary / editorial photographer, Somali-Canadian, based in Ottawa, Ontario. Business built on word of mouth.
-- Email: info@mahamoudphotography.ca · Instagram: @mahamoud.photography · Site: https://mahamoudphotography.com
+- Email: info@mahamoudphotography.com · Instagram: @mahamoud.photography · Site: https://mahamoudphotography.com
 - Google Business Profile: https://g.page/r/CZOdJmkL5uCpEBM · Leave-a-review link: https://g.page/r/CZOdJmkL5uCpEBM/review · 3 Google reviews (5.0) as of 2026-11-28. Getting more reviews is a top priority.
 - Serves Ottawa, Toronto, Montreal; destination weddings anywhere in Canada.
 - Style: documentary, mostly candid, light direction when it helps. Warm, rich tones that age well. Calm, low-key presence; great with camera-shy couples.

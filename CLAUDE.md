@@ -6,7 +6,7 @@ Hosting: GitHub Pages from the `main` branch of `MahamoudMedia/mahamoudphotograp
 ## Business
 - Documentary / editorial photographer based in Ottawa; travels to Toronto and Montreal, destination weddings across Canada.
 - Services: weddings, engagement & couples, portraits, events, baby showers, birthdays, corporate.
-- Contact email: info@mahamoudphotography.ca · Instagram: @mahamoud.photography
+- Contact email: info@mahamoudphotography.com · Instagram: @mahamoud.photography
 - Prices are CAD plus applicable taxes (shown as "CAD + tax"). Full gallery delivered within 1 week. Couples from $549; weddings Essential $2,400 / Signature $2,999 (most popular) / Premium $4,499. 50% retainer, balance due 2 weeks before.
 
 ## How the site is built

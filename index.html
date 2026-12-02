@@ -49,7 +49,7 @@
     "name":"Mahamoud Photography",
     "url":"https://mahamoudphotography.com",
     "priceRange":"$$-$$$",
-    "email":"info@mahamoudphotography.ca",
+    "email":"info@mahamoudphotography.com",
     "image":"https://mahamoudphotography.com/images/hero-2.jpg",
     "description":"Documentary and editorial wedding photographer based in Ottawa, serving Ottawa, Toronto, and Montreal. Photojournalistic style, cinematic editing.",
     "address":{"@type":"PostalAddress","addressLocality":"Ottawa","addressRegion":"ON","addressCountry":"CA"},
@@ -972,7 +972,7 @@ section.stage{scroll-margin-top:0}
       </div>
       <div class="contact-box anim" style="transition-delay:0.15s">
         <div class="contact-box-title">Direct Contact</div>
-        <div class="contact-row"><a href="mailto:info@mahamoudphotography.ca">info@mahamoudphotography.ca</a></div>
+        <div class="contact-row"><a href="mailto:info@mahamoudphotography.com">info@mahamoudphotography.com</a></div>
         <div class="contact-row"><a href="https://www.instagram.com/mahamoud.photography" target="_blank" rel="noopener">@mahamoud.photography</a></div>
         <div class="contact-row"><a href="https://mahamoudphotography.com" style="color:var(--text-muted);text-decoration:none">mahamoudphotography.com</a></div>
       </div>
@@ -1044,8 +1044,8 @@ section.stage{scroll-margin-top:0}
       <button type="submit" class="submit-btn" id="submitBtn">Send My Inquiry</button>
       <div class="form-fallback" id="formFallback" hidden role="alert">
         <p><strong>Your message couldn't be sent from here.</strong> Nothing you typed is lost: tap below and it opens in your email app, ready to send.</p>
-        <a class="btn-gold" id="fallbackMail" href="mailto:info@mahamoudphotography.ca">Email my inquiry instead</a>
-        <p class="form-fallback-alt">Or write to <a href="mailto:info@mahamoudphotography.ca">info@mahamoudphotography.ca</a></p>
+        <a class="btn-gold" id="fallbackMail" href="mailto:info@mahamoudphotography.com">Email my inquiry instead</a>
+        <p class="form-fallback-alt">Or write to <a href="mailto:info@mahamoudphotography.com">info@mahamoudphotography.com</a></p>
       </div>
       </form>
       <div class="form-promise">You'll hear back from me, not an assistant.</div>
@@ -1214,7 +1214,7 @@ section.stage{scroll-margin-top:0}
     </div>
     <div>
       <span class="foot-col-title">Get in Touch</span>
-      <div class="foot-contact-item"><span class="foot-contact-label">Email</span><div class="foot-contact-value"><a href="mailto:info@mahamoudphotography.ca">info@mahamoudphotography.ca</a></div></div>
+      <div class="foot-contact-item"><span class="foot-contact-label">Email</span><div class="foot-contact-value"><a href="mailto:info@mahamoudphotography.com">info@mahamoudphotography.com</a></div></div>
       <div class="foot-contact-item"><span class="foot-contact-label">Instagram</span><div class="foot-contact-value"><a href="https://www.instagram.com/mahamoud.photography" target="_blank" rel="noopener">@mahamoud.photography</a></div></div>
       <div class="foot-contact-item"><span class="foot-contact-label">Serving</span><div class="foot-contact-value">Ottawa · <a href="/toronto-wedding-photographer/">Toronto</a> · <a href="/montreal-wedding-photographer/">Montreal</a></div></div>
       <a href="#booking" class="btn-gold" style="margin-top:1rem;display:inline-block">Book Now</a>
@@ -1468,7 +1468,7 @@ function showMailFallback(data) {
     'Session: ' + (data.service || '-'), 'Date: ' + (data.date || '-'), 'City: ' + (data.city || '-'),
     'Heard about me: ' + (data.source || '-'), '', data.message || ''
   ];
-  const href = 'mailto:info@mahamoudphotography.ca?subject=' + encodeURIComponent(data._subject) + '&body=' + encodeURIComponent(lines.join('\n'));
+  const href = 'mailto:info@mahamoudphotography.com?subject=' + encodeURIComponent(data._subject) + '&body=' + encodeURIComponent(lines.join('\n'));
   document.getElementById('fallbackMail').href = href;
   const box = document.getElementById('formFallback');
   box.hidden = false;
