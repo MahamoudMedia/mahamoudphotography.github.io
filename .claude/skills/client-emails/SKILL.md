@@ -16,7 +16,7 @@ Read `.claude/business.md` for policies and voice. Ask for the client's names, e
 | Sneak peek (Signature) | within 48 h | 3–5 favourites attached, gallery coming within the week |
 | Gallery delivery | within 1 week | link placeholder `[GALLERY LINK]`, how to download, printing rights, album add-on (+$350) mention |
 | Review request | 3–5 days after delivery | ask for a Google review `https://g.page/r/CZOdJmkL5uCpEBM/review` + permission to feature on the site and Instagram |
-| Referral / anniversary | 11 months later | warm check-in, referral ask, engagement/couples session offer |
+| Referral / anniversary | 11 months later | warm check-in, referral ask with the reward ($100 off their next session for any referral who books), engagement/couples session offer |
 
 Rules: subject line, under 150 words, one clear ask, sign "Mahamoud". Personalise with one real detail. Never promise anything not in business.md.
 

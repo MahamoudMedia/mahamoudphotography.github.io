@@ -8,7 +8,7 @@ description: Draft a reply to a new client inquiry (website form, email, Instagr
 1. Read `.claude/business.md` for packages, add-ons, taxes and voice.
 2. Pull out from the inquiry: names, session type, date, city/venue, hours or guest count, anything they care about. List what's missing.
 3. Pick the best-fit package (and one alternative if it's close). Recommend honestly; don't push the biggest package.
-4. Build a quote:
+4. Build a quote (until Feb 28, 2027: apply the $200 engagement-season discount to any 2027 wedding and mention the deadline):
    - package + add-ons (travel +$299 if Toronto/Montreal)
    - subtotal, tax line (13% HST Ontario; 5% GST + 9.975% QST Quebec), total
    - 50% retainer and when the balance is due (2 weeks before)

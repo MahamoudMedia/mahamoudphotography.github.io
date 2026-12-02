@@ -42,3 +42,10 @@ Baby showers, birthdays/parties, corporate events, multi-day celebrations: no pu
 
 ## Voice
 First person ("I"), warm, short sentences, plain words, a little playful. Honest, never salesy ("I'd rather help you choose right than upsell you"). No exclamation-mark spam, no clichés like "capture your special day", no emojis in emails.
+
+## Growth decisions (2026-12-02)
+- Positioning / headline: "Your wedding, every tradition." Multicultural weddings (Muslim, Arab, Somali, South Asian, mixed) are the niche to lead with.
+- Engagement-season offer: book a 2027 wedding by Feb 28, 2027 → save $200. The site banner reverts automatically on Mar 1, 2027. Apply the $200 to wedding quotes for inquiries received before then.
+- Referral reward: a past client who refers someone who books gets $100 off their next session.
+- Paid ads: about $150/month on Instagram/Facebook ads only, starting January 2027.
+- Lead tracking: the inquiry form asks "How did you hear about me?" and records the visit source (utm or referrer); Google Analytics logs a `generate_lead` event.

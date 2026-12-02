@@ -167,7 +167,8 @@ nav.solid{background:rgba(0,0,0,.92)}
 .hero-btns{display:flex;gap:14px;flex-wrap:wrap;justify-content:center}
 .hero-btns .btn-gold{background:#0071e3;color:#fff;border-color:#0071e3}
 .hero-btns .btn-gold:hover{background:#0077ed}
-.hero-btns .btn-outline{color:#2997ff;border-color:#2997ff;background:transparent;-webkit-backdrop-filter:none;backdrop-filter:none}
+.hero-btns .btn-outline{color:#fff;border-color:rgba(255,255,255,.85);background:rgba(0,0,0,.28);-webkit-backdrop-filter:none;backdrop-filter:none}
+.hero-sub,.hero-title,.hero-tag{text-shadow:0 1px 14px rgba(0,0,0,.55)}
 .hero-btns .btn-outline:hover{background:#0071e3;color:#fff;border-color:#0071e3}
 .hero-stats{position:absolute;left:0;right:0;bottom:108px;z-index:2;display:flex;gap:40px;justify-content:center;padding:0}
 .h-stat-n{font-family:var(--display);font-size:28px;font-weight:600;letter-spacing:-.03em;color:#fff;display:block;line-height:1.1}
@@ -526,7 +527,7 @@ section.stage{scroll-margin-top:0}
 
 <!-- BANNER -->
 <div id="banner">
-  Now booking 2026 &amp; 2027 weddings &amp; events —
+  <span id="bannerText" data-offer-until="2027-03-01" data-fallback="Now booking 2026 &amp; 2027 weddings &amp; events —">Just engaged? Book your 2027 wedding by Feb 28 and save $200 —</span>
   <a href="#booking">Check my availability →</a>
   <button onclick="document.getElementById('banner').hidden=true;setScrollPadding()" aria-label="Close">×</button>
 </div>
@@ -610,8 +611,8 @@ section.stage{scroll-margin-top:0}
   </div>
   <div class="hero-content">
     <h1 class="hero-tag">Ottawa Wedding &amp; Portrait Photographer</h1>
-    <p class="hero-title">Memories That<br>Last <em>Forever</em></p>
-    <p class="hero-sub">I photograph weddings, couples &amp; events across Ottawa, Toronto &amp; Montreal. Candid, unforced coverage that feels the way the day actually felt.</p>
+    <p class="hero-title">Your wedding,<br>every <em>tradition.</em></p>
+    <p class="hero-sub">Documentary photography for multicultural weddings, couples &amp; events across Ottawa, Toronto &amp; Montreal. Candid, unforced, and your full gallery in one week.</p>
     <div class="hero-btns">
       <a href="#booking" class="btn-gold">Book a Session</a>
       <a href="#portfolio" class="btn-outline">View My Work</a>
@@ -1364,6 +1365,8 @@ function toggleFaq(btn){
 
 // Remember how this visitor arrived (utm_source or referring site) so it reaches the inquiry email.
 (function(){ try { if (sessionStorage.getItem('mp_utm')) return; var q=new URLSearchParams(location.search), u=q.get('utm_source'); var r=document.referrer && !document.referrer.includes(location.hostname) ? new URL(document.referrer).hostname : ''; var v=u ? 'utm:'+u+(q.get('utm_campaign')?'/'+q.get('utm_campaign'):'') : (r ? 'ref:'+r : 'direct'); sessionStorage.setItem('mp_utm', v); } catch(e) {} })();
+// Engagement-season offer: switch the banner back to the standard message once the deadline passes.
+(function(){ var t=document.getElementById('bannerText'); if(!t) return; var until=new Date(t.dataset.offerUntil+'T00:00:00'); if(new Date()>=until) t.textContent=t.dataset.fallback.replace('&amp;','&'); })();
 // ── FORM ──
 function clearFieldError(id) {
   const fg = document.getElementById(id).closest('.fg');
