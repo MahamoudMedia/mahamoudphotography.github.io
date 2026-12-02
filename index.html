@@ -988,17 +988,18 @@ section.stage{scroll-margin-top:0}
       <div class="form-fields" id="formFields">
       <div class="form-title">Book Your Session</div>
       <div class="form-sub">I personally reply to every inquiry — usually within 24 hours.</div>
-      <form id="bookingForm" novalidate>
+      <form id="bookingForm" action="https://formspree.io/f/xojyjbyb" method="POST" novalidate>
+      <input type="hidden" name="_subject" value="New booking inquiry (website)">
       <input type="text" name="mp_trap_x7" id="mp_trap_x7" tabindex="-1" autocomplete="new-password" aria-hidden="true" data-lpignore="true" data-1p-ignore="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0;pointer-events:none">
       <div class="form-row2">
-        <div class="fg"><label for="fname">First Name *</label><input type="text" id="fname" placeholder="Jane" autocomplete="given-name" required aria-required="true"><span class="field-error">Please enter your first name.</span></div>
-        <div class="fg"><label for="lname">Last Name *</label><input type="text" id="lname" placeholder="Smith" autocomplete="family-name"></div>
+        <div class="fg"><label for="fname">First Name *</label><input type="text" name="first_name" id="fname" placeholder="Jane" autocomplete="given-name" required aria-required="true"><span class="field-error">Please enter your first name.</span></div>
+        <div class="fg"><label for="lname">Last Name *</label><input type="text" name="last_name" id="lname" placeholder="Smith" autocomplete="family-name"></div>
       </div>
-      <div class="fg"><label for="email">Email Address *</label><input type="email" id="email" placeholder="jane@email.com" autocomplete="email" required aria-required="true"><span class="field-error">Please enter a valid email address.</span></div>
-      <div class="fg"><label for="phone">Phone Number</label><input type="tel" id="phone" placeholder="(613) 000-0000" autocomplete="tel"></div>
+      <div class="fg"><label for="email">Email Address *</label><input type="email" name="email" id="email" placeholder="jane@email.com" autocomplete="email" required aria-required="true"><span class="field-error">Please enter a valid email address.</span></div>
+      <div class="fg"><label for="phone">Phone Number</label><input type="tel" name="phone" id="phone" placeholder="(613) 000-0000" autocomplete="tel"></div>
       <div class="fg">
         <label for="service">Type of Session *</label>
-        <select id="service" required aria-required="true">
+        <select name="service" id="service" required aria-required="true">
           <option value="" disabled selected>Select a service...</option>
           <option>Engagement &amp; Couples ($549)</option>
           <option>Wedding — Essential, 6 hrs ($2,400)</option>
@@ -1013,10 +1014,10 @@ section.stage{scroll-margin-top:0}
         <span class="field-error">Please select a session type.</span>
       </div>
       <div class="form-row2">
-        <div class="fg"><label for="date">Event Date</label><input type="date" id="date"></div>
+        <div class="fg"><label for="date">Event Date</label><input type="date" name="event_date" id="date"></div>
         <div class="fg">
           <label for="city">City</label>
-          <select id="city">
+          <select name="city" id="city">
             <option value="" disabled selected>Select city...</option>
             <option>Ottawa, ON</option>
             <option>Toronto, ON</option>
@@ -1027,7 +1028,7 @@ section.stage{scroll-margin-top:0}
       </div>
       <div class="fg">
         <label for="source">How did you hear about me?</label>
-        <select id="source">
+        <select name="heard_about_me" id="source">
           <option value="" disabled selected>Select one...</option>
           <option>Google search or Maps</option>
           <option>Instagram</option>
@@ -1039,7 +1040,7 @@ section.stage{scroll-margin-top:0}
           <option>Other</option>
         </select>
       </div>
-      <div class="fg"><label for="message">Tell Me About Your Vision</label><textarea id="message" placeholder="Share details about your event, ideas, or any questions..."></textarea></div>
+      <div class="fg"><label for="message">Tell Me About Your Vision</label><textarea name="message" id="message" placeholder="Share details about your event, ideas, or any questions..."></textarea></div>
       <button type="submit" class="submit-btn" id="submitBtn">Send My Inquiry</button>
       <div class="form-fallback" id="formFallback" hidden role="alert">
         <p><strong>Your message couldn't be sent from here.</strong> Nothing you typed is lost: tap below and it opens in your email app, ready to send.</p>
