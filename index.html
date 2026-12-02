@@ -985,7 +985,7 @@ section.stage{scroll-margin-top:0}
       <div class="form-title">Book Your Session</div>
       <div class="form-sub">I personally reply to every inquiry — usually within 24 hours.</div>
       <form id="bookingForm" novalidate>
-      <input type="text" name="company" id="company_hp" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0;pointer-events:none">
+      <input type="text" name="mp_trap_x7" id="mp_trap_x7" tabindex="-1" autocomplete="new-password" aria-hidden="true" data-lpignore="true" data-1p-ignore="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0;pointer-events:none">
       <div class="form-row2">
         <div class="fg"><label for="fname">First Name *</label><input type="text" id="fname" placeholder="Jane" autocomplete="given-name" required aria-required="true"><span class="field-error">Please enter your first name.</span></div>
         <div class="fg"><label for="lname">Last Name *</label><input type="text" id="lname" placeholder="Smith" autocomplete="family-name"></div>
@@ -1369,8 +1369,8 @@ function clearFieldError(id) {
 
 function submitForm(e) {
   if (e && e.preventDefault) e.preventDefault();
-  const hp = document.getElementById('company_hp');
-  if (hp && hp.value) { return; }  // honeypot: silently drop bots
+  const hp = document.getElementById('mp_trap_x7');
+  const maybeSpam = !!(hp && hp.value);  // honeypot: flag it, but never drop a message silently
   let valid = true;
 
   const fname = document.getElementById('fname');
@@ -1396,7 +1396,11 @@ function submitForm(e) {
     valid = false;
   }
 
-  if (!valid) return;
+  if (!valid) {
+    const firstBad = document.querySelector('#bookingForm .fg.has-error');
+    if (firstBad) { firstBad.scrollIntoView({behavior:'smooth', block:'center'}); const f = firstBad.querySelector('input,select,textarea'); if (f) setTimeout(() => f.focus({preventScroll:true}), 400); }
+    return;
+  }
 
   // Collect all fields
   const btn = document.getElementById('submitBtn');
@@ -1404,7 +1408,7 @@ function submitForm(e) {
   btn.textContent = 'Sending...';
 
   const data = {
-    _subject: 'New booking inquiry from ' + fname.value.trim() + ' (' + (service.value || 'photography') + ')',
+    _subject: (maybeSpam ? '[possible spam] ' : '') + 'New booking inquiry from ' + fname.value.trim() + ' (' + (service.value || 'photography') + ')',
     _replyto: email.value.trim(),
     name:    fname.value.trim() + ' ' + document.getElementById('lname').value.trim(),
     email:   email.value.trim(),
