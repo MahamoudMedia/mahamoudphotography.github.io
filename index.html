@@ -1027,6 +1027,20 @@ section.stage{scroll-margin-top:0}
           </select>
         </div>
       </div>
+      <div class="fg">
+        <label for="source">How did you hear about me?</label>
+        <select id="source">
+          <option value="" disabled selected>Select one...</option>
+          <option>Google search or Maps</option>
+          <option>Instagram</option>
+          <option>Friend or past client</option>
+          <option>Venue, planner or other vendor</option>
+          <option>Wedding directory (WeddingWire, Wezoree…)</option>
+          <option>Facebook or Instagram ad</option>
+          <option>Wedding show or event</option>
+          <option>Other</option>
+        </select>
+      </div>
       <div class="fg"><label for="message">Tell Me About Your Vision</label><textarea id="message" placeholder="Share details about your event, ideas, or any questions..."></textarea></div>
       <button type="submit" class="submit-btn" id="submitBtn">Send My Inquiry</button>
       </form>
@@ -1348,6 +1362,8 @@ function toggleFaq(btn){
   if(!wasOpen){ btn.classList.add('open'); btn.setAttribute('aria-expanded','true'); a.classList.add('open'); }
 }
 
+// Remember how this visitor arrived (utm_source or referring site) so it reaches the inquiry email.
+(function(){ try { if (sessionStorage.getItem('mp_utm')) return; var q=new URLSearchParams(location.search), u=q.get('utm_source'); var r=document.referrer && !document.referrer.includes(location.hostname) ? new URL(document.referrer).hostname : ''; var v=u ? 'utm:'+u+(q.get('utm_campaign')?'/'+q.get('utm_campaign'):'') : (r ? 'ref:'+r : 'direct'); sessionStorage.setItem('mp_utm', v); } catch(e) {} })();
 // ── FORM ──
 function clearFieldError(id) {
   const fg = document.getElementById(id).closest('.fg');
@@ -1404,6 +1420,8 @@ function submitForm(e) {
     service: service.value,
     date:    document.getElementById('date').value,
     city:    document.getElementById('city').value || '',
+    source:  document.getElementById('source').value || '',
+    landing: (function(){ try { return sessionStorage.getItem('mp_utm') || ''; } catch(e) { return ''; } })(),
     message: document.getElementById('message').value.trim()
   };
 
@@ -1414,6 +1432,7 @@ function submitForm(e) {
   })
   .then(res => {
     if (res.ok) {
+      try { if (typeof gtag === 'function') gtag('event', 'generate_lead', { service: service.value || '', lead_source: document.getElementById('source').value || '' }); } catch(e) {}
       document.getElementById('formFields').style.opacity = '0';
       document.getElementById('formFields').style.pointerEvents = 'none';
       setTimeout(() => {
