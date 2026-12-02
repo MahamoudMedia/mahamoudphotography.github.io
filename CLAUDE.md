@@ -13,7 +13,7 @@ Hosting: GitHub Pages from the `main` branch of `MahamoudMedia/mahamoudphotograp
 - One static page: `index.html` holds all HTML, CSS (in `<style>`) and JS (in `<script>`). No build step, no framework.
 - Images live in `images/` (hero-*, port-*, chapter-*, ig-*). Portfolio grid uses small `images/port-N.jpg`; the lightbox (`lbImgs` in the script) uses sharp `images/full/port-N.jpg` (≈2000px) where one exists. Keep `width`/`height` and descriptive `alt` on every `<img>`.
 - Full-size originals are NOT kept in the repo; they live on the owner's Mac in `~/Mahamoud Photography/Originals`. Resize before adding (`sips -Z 2000 -s formatOptions 80`).
-- Booking form posts to Formspree (`https://formspree.io/f/xojyjbyb`) via `fetch` in the FORM section of the script.
+- Booking form posts to Formspree (`https://formspree.io/f/xeagyblj`) via `fetch` in the FORM section of the script.
 - A Content-Security-Policy `<meta>` at the top restricts scripts/styles/fonts/connects; add any new external domain there or it will be blocked.
 - SEO: `<title>`, meta description, Open Graph tags and schema.org JSON-LD (business, prices, reviews) are in `<head>`. When prices or reviews change, update both the visible section and the JSON-LD.
 - Update `<lastmod>` in `sitemap.xml` when content changes.

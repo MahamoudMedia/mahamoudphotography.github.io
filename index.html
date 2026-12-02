@@ -988,7 +988,7 @@ section.stage{scroll-margin-top:0}
       <div class="form-fields" id="formFields">
       <div class="form-title">Book Your Session</div>
       <div class="form-sub">I personally reply to every inquiry — usually within 24 hours.</div>
-      <form id="bookingForm" action="https://formspree.io/f/xojyjbyb" method="POST" novalidate>
+      <form id="bookingForm" action="https://formspree.io/f/xeagyblj" method="POST" novalidate>
       <input type="hidden" name="_subject" value="New booking inquiry (website)">
       <input type="text" name="mp_trap_x7" id="mp_trap_x7" tabindex="-1" autocomplete="new-password" aria-hidden="true" data-lpignore="true" data-1p-ignore="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0;pointer-events:none">
       <div class="form-row2">
@@ -1435,7 +1435,7 @@ function submitForm(e) {
   backupToSheet(data);
   const ctrl = ('AbortController' in window) ? new AbortController() : null;
   const timer = ctrl ? setTimeout(() => ctrl.abort(), 15000) : null;
-  fetch('https://formspree.io/f/xojyjbyb', {
+  fetch('https://formspree.io/f/xeagyblj', {
     method: 'POST',
     headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
     body: JSON.stringify(data),
